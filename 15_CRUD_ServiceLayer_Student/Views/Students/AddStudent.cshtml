@@ -1,0 +1,26 @@
+﻿@model Student
+
+<div class="container ">
+    <div class="card shadow col-md-6 mx-auto m-4 p-4 myCard">
+        <form asp-action="AddStudent" method="post">
+            <h2 class="text-danger text-center mb-3">Add Student</h2>
+
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label p-1"></label>
+                <input asp-for="Name" class="form-control myInput" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="City" class="form-label p-1"></label>
+                <input asp-for="City" class="form-control myInput" />
+                <span asp-validation-for="City" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex gap-2 mb-3 justify-content-center">
+                <button type="submit" class="btn btn-primary">Save</button>
+                <a asp-action="StudentList" class="btn btn-secondary">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
