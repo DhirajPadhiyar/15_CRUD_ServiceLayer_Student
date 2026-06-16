@@ -54,7 +54,7 @@ namespace _15_CRUD_ServiceLayer_Student.Controllers
             return RedirectToAction("StudentList");
         }
 
-        public IActionResult UpdateStudent(int id)
+        public IActionResult UpdateStudent(int id) 
         {
             var student = _studentService.GetStudentById(id);
 
